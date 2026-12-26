@@ -1,5 +1,5 @@
 ---
-status: new
+status: delivered
 type: voiceover-only
 product: Craftiloo Pirates Sewing Kit for Kids
 asin: B0C3YQ5RG1
