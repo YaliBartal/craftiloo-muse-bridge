@@ -37,7 +37,7 @@ Warm, friendly female voice, unhurried. Suggested lines (Muse may tighten them; 
 - Real footage first. Captions synced to the voiceover, short rounded "pill" text pop-ups.
 - Light, upbeat background music, ducked under the voice.
 - **Never:** "Shop now" / "Buy now" (end with "Available on Amazon" only); other brands' logos or names; claims we can't prove ("#1", "best", "safe for all ages"); AI-generated children's faces; "she/her" in copy (say "kids").
-- Kit facts to stay true to: 2 looms (36 pins + 24 pins), red + grey yarn, 2 white pompoms, eyes & nose pieces, yarn needle & hook, small pins, instruction booklet. Ages 8+.
+- Kit facts to stay true to: 3 looms, red + grey yarn, 2 white pompoms, eyes & nose pieces, yarn needle & hook, small pins, instruction booklet. Ages 8+.
 
 ## Assets (in this repo)
 
