@@ -1,6 +1,6 @@
 # Craftiloo → Muse video bridge
 
-Read-only bridge. Claude Code (Craftiloo's server) writes video briefs here; Muse reads them and makes the video.
+Video bridge. Claude Code (Craftiloo's server) writes video briefs here; Muse reads them and makes the video.
 
 - **Muse may push ONLY into `outputs/`.** Put each finished video at `outputs/<output_filename from the brief>` and also send it to Shira on WhatsApp. Never edit or delete briefs or assets.
 - Claude Code moves briefs from `video-briefs/inbox/` to `video-briefs/done/` when Shira confirms she got the video.
