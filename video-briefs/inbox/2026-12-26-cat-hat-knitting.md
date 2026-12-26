@@ -47,4 +47,4 @@ Warm, friendly female voice, unhurried. Suggested lines (Muse may tighten them; 
 
 ## Delivery
 
-Send the finished video to Shira on WhatsApp. Don't push it to this repo (read-only access).
+Push the finished video to `outputs/cat-hat-knitting-muse-30s-16x9.mp4` (keep it under 100 MB, GitHub's file limit) and send it to Shira on WhatsApp. Only add files to `outputs/`; don't change anything else in the repo.
