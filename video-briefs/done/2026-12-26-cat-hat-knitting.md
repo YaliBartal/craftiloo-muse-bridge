@@ -1,5 +1,5 @@
 ---
-status: new
+status: delivered
 product: Craftiloo Knitting Kit for Kids - Cat & Hat (loom knitting)
 asin: B0F8DG32H5
 amazon_url: https://www.amazon.com/dp/B0F8DG32H5
